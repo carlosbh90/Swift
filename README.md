@@ -1,18 +1,18 @@
 <div align="center">
 
-# Oxygen-loader 3.2.9
+# Swift 2.5.4
 
-**Roblox executor untuk Windows 10/11 — sUNC 98% · Anti-ban · Level 7**
+**Roblox executor untuk Windows 10/11 — HWID lock · UNC 100% · Anti-ban**
 
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-2f81f7?style=flat-square)
 ![status](https://img.shields.io/badge/status-working-2ea043?style=flat-square)
-![build](https://img.shields.io/badge/build-3.2.9-8957e5?style=flat-square)
+![build](https://img.shields.io/badge/build-2.5.4-8957e5?style=flat-square)
 
 </div>
 
 ## About
 
-Oxygen-loader adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
+Swift adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
 dan auto-attach ke `RobloxPlayerBeta.exe` saat game dibuka. Cocok untuk script harian,
 tidak perlu injector tambahan.
 
@@ -28,9 +28,9 @@ tidak perlu injector tambahan.
 
 ## Install
 
-1. Download **Oxygen-loader-3.2.9.zip** di [Releases](../../releases/latest)
+1. Download **Swift-2.5.4.zip** di [Releases](../../releases/latest)
 2. Ekstrak ke folder permanen (jangan di `Downloads`, jangan di `Temp`)
-3. Jalankan `Oxygen-loader.exe` sebagai Administrator
+3. Jalankan `Swift.exe` sebagai Administrator
 4. Buka Roblox, tunggu tulisan *Attached*, lalu tekan `Insert` untuk menu
 
 > Sudah termasuk `.NET 6 runtime`. Kalau SmartScreen muncul: **More info → Run anyway**.
@@ -39,13 +39,13 @@ tidak perlu injector tambahan.
 
 ```lua
 -- contoh: ambil semua script hub
-loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Oxygen-loader/main/scripts/hub.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Swift/main/scripts/hub.lua"))()
 ```
 
 ## Struktur
 
 ```
-Oxygen-loader.exe         main binary
+Swift.exe         main binary
 autoexec/          script yang jalan otomatis
 scripts/           contoh script
 docs/              daftar script & FAQ
